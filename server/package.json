@@ -1,0 +1,22 @@
+{
+  "name": "video-support-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mediasoup": "^3.14.16",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.1",
+    "nanoid": "^5.0.9",
+    "socket.io": "^4.8.1"
+  }
+}
